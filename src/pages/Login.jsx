@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { loginUser } from "../utils/auth";
+import { loginUser } from "../utils/auth.jsx";
 
 export default function Login({ onLogin, onSwitch }) {
   const [identity, setIdentity] = useState("");

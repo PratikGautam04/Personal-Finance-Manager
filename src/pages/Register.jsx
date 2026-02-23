@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { registerUser } from "../utils/auth";
+import { registerUser } from "../utils/auth.jsx";
 
 export default function Register({ onSwitch }) {
   const [name, setName] = useState("");
